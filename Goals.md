@@ -4,7 +4,7 @@ If you're wondering what in the world we're trying to achieve here, look no furt
 
 This app originally started as an idea, just like most apps do! I later discovered down the road of trying to implement the new Toolbar and Menudrawer was a little bit tricky. I later was able to figure it out and couldn't believe how much nicer it made my application look.
 
-Google released (well, updated) their source for IOSchedule application, and so I decided to both study and implement parts of their code into my app (which at the time really didn't have a title) to create an app that was not only beautiful, but efficient and optimized.
+Google released (well, updated) their source for their IOSchedule application, so I decided to both study, and implement parts of the(ir) code into my app (which at the time really didn't have a title) to create an app that was not only beautiful, but efficient.
 
 Naturally, I became excited at how great this app looked, so I figured I'd share it with the rest of the world. Soon after, I figured "Why stop at just adding only one thing to this?", and so, I added more things that I figured would be useful for developers (or any interested parties), or even just practical and almost common in most apps, and just like that... ToolbarMenudrawer was born!
 
